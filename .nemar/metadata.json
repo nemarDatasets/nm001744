@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Siviero, Ilaria": {},
+    "Mazzi, Chiara": {},
+    "Savazzi, Silvia": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24104007",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001744",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001744",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "16.29 GB (29 files)"
+  ],
+  "formats": [
+    ".json",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Steady-state visual evoked potential (SSVEP) EEG recordings from 9 patients with Retinitis Pigmentosa and 19 healthy controls (N=28), collected to investigate residual visual responsivity and network reactivity. Participants viewed a dartboard-like checkerboard divided into 16 sectors across three concentric rings, with each sector stimulated in a separate block. The dataset comprises about 25 hours of raw EEG converted to BIDS from the original Zenodo deposit.",
+  "methods_description": "A circular checkerboard divided into 16 sectors arranged in three concentric rings (inner, middle, outer) was presented. Each sector was stimulated in a separate block at a steady-state frequency. Event markers are two-digit codes: the first digit gives the ring and the second the sector position within the ring.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "Retinitis Pigmentosa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012174"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "visual field"
+    },
+    {
+      "term": "network reactivity"
+    }
+  ],
+  "source_hash": "0e32ec308f6ac09681a514b8e5046bd4926e2b51ab02c113c1b2234bbd7fcf1a"
+}
