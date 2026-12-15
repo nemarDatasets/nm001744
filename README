@@ -1,0 +1,31 @@
+# Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP
+
+**Source:** https://zenodo.org/records/24104007
+**DOI:** 10.5281/zenodo.24104007
+**License:** CC BY 4.0
+
+This dataset contains steady-state visual evoked potential (SSVEP) EEG recordings collected from 9 patients with Retinitis Pigmentosa (RP) and 19 healthy control participants (total N=28).
+
+## Conversion scope
+
+All 28 raw EEGLAB .set files (files without `_FIR` suffix) from https://zenodo.org/records/24104007 were converted to BIDS. The 28 FIR-filtered preprocessed files (`*_FIR_SSVEP.set`) were not included in this deposit; they are available at the source record.
+
+Approximately 25.3 h of EEG recorded across 28 participants.
+
+## Paradigm
+
+A circular dartboard-like checkerboard divided into 16 sectors arranged in three concentric rings was presented. Each sector was stimulated in a separate block at a steady-state frequency. Event marker codes are two-digit numbers: the first digit indicates the ring (1=inner, 2=middle, 3=outer) and the second the sector position within that ring.
+
+## Task labels
+
+| task | description |
+|------|-------------|
+| ssvep | SSVEP recording across all ring/sector blocks |
+
+## Ethics
+
+IRB approval documentation was absent from the upstream Zenodo deposit for this dataset (10.5281/zenodo.24104007). Interested readers should contact the depositing authors for ethics documentation.
+
+## Citation
+
+Siviero, I., Mazzi, C., Savazzi, S. (10.5281/zenodo.24104007). Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP. Zenodo. https://doi.org/10.5281/zenodo.24104007

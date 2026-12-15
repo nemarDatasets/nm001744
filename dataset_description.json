@@ -1,0 +1,22 @@
+{
+  "Name": "Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Siviero, Ilaria",
+    "Mazzi, Chiara",
+    "Savazzi, Silvia"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/24104007",
+      "DOI": "10.5281/zenodo.24104007",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/24104007"
+  ]
+}

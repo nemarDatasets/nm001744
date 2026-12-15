@@ -1,0 +1,14 @@
+{
+  "TaskName": "ssvep",
+  "TaskDescription": "Steady-state visual evoked potential (SSVEP) recording. A circular dartboard-like checkerboard divided into 16 sectors arranged in three concentric rings was presented. Each sector was stimulated in a separate block.",
+  "InstitutionName": "University of Verona",
+  "PowerLineFrequency": 50,
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "Manufacturer": "n/a",
+  "ManufacturersModelName": "n/a",
+  "SamplingFrequency": 1000.0,
+  "RecordingDuration": 2930.979,
+  "EEGChannelCount": 64,
+  "SoftwareFilters": "n/a"
+}
