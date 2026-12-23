@@ -24,8 +24,12 @@ A circular dartboard-like checkerboard divided into 16 sectors arranged in three
 
 ## Ethics
 
-IRB approval documentation was absent from the upstream Zenodo deposit for this dataset (10.5281/zenodo.24104007). Interested readers should contact the depositing authors for ethics documentation.
+"Data were collected in accordance with protocols approved by the local ethics committee (CARP - Comitato di Approvazione della Ricerca sulla Persona; 08.R1/2024). All subjects gave written informed consent in accordance with the Declaration of Helsinki." Quoted from the authors' preprint on the same cohort (Siviero et al., https://doi.org/10.64898/2026.08.18.745442). The Zenodo record itself holds no ethics statement.
 
 ## Citation
 
 Siviero, I., Mazzi, C., Savazzi, S. (10.5281/zenodo.24104007). Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP. Zenodo. https://doi.org/10.5281/zenodo.24104007
+
+## Source
+
+Zenodo, version record 24104007: https://zenodo.org/records/24104007 (doi:10.5281/zenodo.24104007), CC BY 4.0.

@@ -1,3 +1,7 @@
+1.0.1	2026-12-23
+	- Added EthicsApprovals, quoted from the authors' preprint on the same cohort, and linked the preprint.
+	- Added a Source section to README.
+
 1.0.0 2026-12-15
   - Initial BIDS conversion from Zenodo record 24104007.
   - 28 raw EEGLAB .set files converted; 28 FIR-filtered preprocessed files excluded.
