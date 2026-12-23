@@ -22,6 +22,12 @@ A circular dartboard-like checkerboard divided into 16 sectors arranged in three
 |------|-------------|
 | ssvep | SSVEP recording across all ring/sector blocks |
 
+## Recording setup and layout
+
+Each recording has 64 EEG channels sampled at 1000 Hz and is stored in EEGLAB format. The source record states no amplifier or reference.
+
+Files: `sub-<C01..C19 | P01..P13>/eeg/sub-<label>_task-ssvep_eeg.set` with a matching `_eeg.json`; `participants.tsv` gives the group (C = healthy control, P = patient). Event markers are stored inside the `.set` files.
+
 ## Ethics
 
 "Data were collected in accordance with protocols approved by the local ethics committee (CARP - Comitato di Approvazione della Ricerca sulla Persona; 08.R1/2024). All subjects gave written informed consent in accordance with the Declaration of Helsinki." Quoted from the authors' preprint on the same cohort (Siviero et al., https://doi.org/10.64898/2026.08.18.745442). The Zenodo record itself holds no ethics statement.
