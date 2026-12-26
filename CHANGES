@@ -1,3 +1,7 @@
+1.0.2	2026-12-26
+	- README: group codes HC and RP as in participants.tsv, and channel types from the labels in the source files.
+	- EEG sidecars: EEGChannelCount 60 and EOGChannelCount 4 (HEOG_L, HEOG_R, VEOG_UP, VEOG_DOWN) instead of 64 EEG channels. LM has no type in the source and stays counted as EEG. No recording changed.
+
 1.0.1	2026-12-23
 	- Added EthicsApprovals, quoted from the authors' preprint on the same cohort, and linked the preprint.
 	- Added a Source section to README.

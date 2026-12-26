@@ -9,6 +9,7 @@
   "ManufacturersModelName": "n/a",
   "SamplingFrequency": 1000.0,
   "RecordingDuration": 3113.799,
-  "EEGChannelCount": 64,
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 4,
   "SoftwareFilters": "n/a"
 }
