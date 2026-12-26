@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Residual visual responsivity and network reactivity in Retinitis Pigmentosa - SSVEP",
-  "description": "Steady-state visual evoked potential (SSVEP) EEG recordings from 9 patients with Retinitis Pigmentosa and 19 healthy controls (N=28). Participants viewed a dartboard-like checkerboard of 16 sectors arranged in three concentric rings, with each sector stimulated in a separate block. The dataset supports investigation of residual cortical visual responsivity and network reactivity in inherited retinal degeneration.",
-  "methods_description": "64-channel EEG was recorded at 1000 Hz and stored in EEGLAB format. A circular checkerboard of 16 sectors in three concentric rings (inner, middle, outer) was presented, with each sector flickering at a steady-state frequency in its own block. Event markers encode ring and sector position.",
+  "description": "Steady-state visual evoked potential (SSVEP) EEG recordings from 9 patients with Retinitis Pigmentosa and 19 healthy controls (N=28). A dartboard-like checkerboard with 16 sectors in three concentric rings was presented, with each sector stimulated in a separate block at a steady-state frequency. The dataset supports study of residual visual responsivity and network reactivity in Retinitis Pigmentosa.",
+  "methods_description": "Participants viewed a circular checkerboard divided into 16 sectors arranged in three concentric rings, with each sector stimulated in a separate block at a steady-state frequency. EEG was recorded with 64 channels (59 EEG, 4 EOG, and one LM channel) at 1000 Hz and stored in EEGLAB format. Event markers are two-digit codes indicating ring and sector position.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "EEG"
     },
     {
-      "term": "Steady-state visual evoked potentials"
+      "term": "SSVEP"
     },
     {
       "term": "Retinitis Pigmentosa",
@@ -34,10 +34,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012174"
     },
     {
-      "term": "Visual cortex"
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     },
     {
-      "term": "Inherited retinal degeneration"
+      "term": "visual system"
     }
   ],
   "related_identifiers": [
@@ -76,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "07855f2a8a1ce96e813f7a5936eada68f793023953254eda31038f27f014712e"
+  "source_hash": "8f8dbb0cf81cbe2bfd61e4b4caa00f94296c9758ccc69c301119ba38401d83a2"
 }
